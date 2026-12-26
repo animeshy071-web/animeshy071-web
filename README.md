@@ -4,12 +4,12 @@
 
 <table align="center">
   <tr>
-    <td width="50%"><a href="https://github.com/animeshy071-web/MESHplay"><b>MESHplay</b></a><br />A console-style gaming OS for your PC</td>
-    <td width="50%"><a href="https://github.com/animeshy071-web/SiuBUM"><b>SiuBUM</b></a><br />Gym, nutrition and college in one tracker</td>
+    <td width="50%" valign="top"><h3><a href="https://github.com/animeshy071-web/MESHplay">MESHplay</a></h3>Turns your PC into a game console, with your phone as the controller.</td>
+    <td width="50%" valign="top"><h3><a href="https://github.com/animeshy071-web/swiPT">swiPT</a></h3>Turns long AI answers into a deck of cards you swipe through.</td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/animeshy071-web/swiPT"><b>swiPT</b></a><br />Swipe through AI answers like cards</td>
-    <td width="50%"><a href="https://github.com/animeshy071-web/siportal"><b>SIS Portal</b></a><br />One home for students, faculty and admin</td>
+    <td width="50%" valign="top"><h3>The Last Lamp</h3>A cozy pixel-art bar mystery for the browser. In development.</td>
+    <td width="50%" valign="top"><h3><a href="https://github.com/animeshy071-web/HELPinhex">HELPinhex</a></h3>Tells tech beginners what to do, step by step. In development.</td>
   </tr>
 </table>
 
@@ -18,7 +18,6 @@
 </p>
 
 <p align="center">
-  <b>Building now:</b> <a href="https://github.com/animeshy071-web/HELPinhex">HELPinhex</a>, a guide for tech beginners<br />
   <b>Team builds:</b> <a href="https://github.com/sakshamwadhankar/CodeRush2.0_Dead_Pixel">Aegis Research OS</a> · <a href="https://github.com/sakshamwadhankar/blockchain-voting">KWOTE</a> · <a href="https://github.com/sakshamwadhankar/Far-Away">Komvos</a> · <a href="https://github.com/sakshamwadhankar/TruthLens">TruthLens</a><br />
   <b>Works with:</b> Python, TypeScript, React, Node.js, C++, Solidity, Firebase, LLM pipelines and multi-agent systems
 </p>
