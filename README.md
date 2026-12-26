@@ -4,12 +4,12 @@
 
 <table align="center">
   <tr>
-    <td width="50%" valign="top"><h3><a href="https://github.com/animeshy071-web/MESHplay">MESHplay</a></h3>Turns your PC into a game console, with your phone as the controller.</td>
-    <td width="50%" valign="top"><h3><a href="https://github.com/animeshy071-web/swiPT">swiPT</a></h3>Turns long AI answers into a deck of cards you swipe through.</td>
+    <td width="50%" valign="top"><a href="https://github.com/animeshy071-web/MESHplay"><img src="./assets/projects/meshplay.webp" width="400" alt="MESHplay home screen with a game card selected" /></a><br /><b><a href="https://github.com/animeshy071-web/MESHplay">MESHplay</a></b><br />Turns your PC into a game console, with your phone as the controller.</td>
+    <td width="50%" valign="top"><a href="https://github.com/animeshy071-web/swiPT"><img src="./assets/projects/swipt.webp" width="400" alt="swiPT showing one answer as a card on a retro TV" /></a><br /><b><a href="https://github.com/animeshy071-web/swiPT">swiPT</a></b><br />Turns long AI answers into a deck of cards you swipe through.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><h3>The Last Lamp</h3>A cozy pixel-art bar mystery for the browser. In development.</td>
-    <td width="50%" valign="top"><h3><a href="https://github.com/animeshy071-web/HELPinhex">HELPinhex</a></h3>Tells tech beginners what to do, step by step. In development.</td>
+    <td width="50%" valign="top"><img src="./assets/projects/lastlamp.webp" width="400" alt="The pixel-art bar at night, with a pool table and guests at the counter" /><br /><b>The Last Lamp</b><br />A cozy pixel-art bar mystery for the browser. In development.</td>
+    <td width="50%" valign="top"><a href="https://github.com/animeshy071-web/HELPinhex"><img src="./assets/projects/helpinhex.webp" width="400" alt="HELPinhex home page" /></a><br /><b><a href="https://github.com/animeshy071-web/HELPinhex">HELPinhex</a></b><br />Tells tech beginners what to do, step by step. In development.</td>
   </tr>
 </table>
 
