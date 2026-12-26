@@ -1,34 +1,38 @@
-name: Update Profile Metrics
+name: Update contribution city
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Run daily at midnight UTC
+    - cron: '0 0 * * *' # Daily at midnight UTC
   workflow_dispatch: # Allow manual trigger
   push:
     branches:
       - main
+    paths:
+      - build_profile.py
 
 jobs:
-  update-metrics:
+  update-city:
     runs-on: ubuntu-latest
     permissions:
       contents: write
 
     steps:
-      - name: Checkout Repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
-      - name: Fetch Real GitHub Activity & Update SVG
-        run: python update_metrics.py
+      - name: Redraw the city from real contributions
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python build_profile.py city
 
-      - name: Commit & Push If Changed
+      - name: Commit and push if it changed
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/github-metrics.svg
-          git diff --staged --quiet || (git commit -m "chore(telemetry): auto-update real contribution metrics" && git push)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/night/city.svg
+          git diff --staged --quiet || (git commit -m "chore: update contribution city" && git push)
